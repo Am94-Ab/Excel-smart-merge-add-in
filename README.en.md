@@ -43,6 +43,10 @@ You have a grade sheet and a student register, and the name is the only link bet
 
 Sources and limits of this comparison are in the [research notes](docs/research.md) (Arabic).
 
+The Merge window in Power Query. Its lists are empty because it cannot see sheet tables until they become queries:
+
+<img src="docs/images/power-query-merge.png" width="440" alt="The Power Query Merge window with no queries">
+
 ## Requirements
 - Windows 10 or 11.
 - Desktop Excel 2010 or later, 32-bit or 64-bit.
@@ -87,8 +91,6 @@ The result has 23 rows instead of 22 because one name repeats in the register. T
 
 ### 1. Choose the two tables
 
-![Step 1: choose the tables and the fields to compare](docs/images/en-1-tables.png)
-
 The **first table** is the one you want to complete. The **second** is the one you take data from.
 
 | Control | What it does |
@@ -120,8 +122,6 @@ The add-in suggests the two columns from the similarity of their values. Change 
 
 ### 3. Review the matches
 
-![Step 2: review the suggestions](docs/images/en-2-review.png)
-
 The strip at the top lists what the add-in found in your data: repeated keys, rows with no key, extra spaces. Below it are four tabs:
 
 | Tab | What it holds |
@@ -137,8 +137,6 @@ If you press Next while suggestions are still undecided, the add-in asks whether
 
 ### 4. Choose the shape of the result
 
-![Step 3: choose the rows, the columns and the destination](docs/images/en-3-result.png)
-
 | Choice | Rows in the result |
 |---|---|
 | **All of the first table** | Every first-table row, plus second-table data where matched |
@@ -153,13 +151,17 @@ If you press Next while suggestions are still undecided, the add-in asks whether
 - **Destination:** a new sheet, a new workbook, or columns next to your first table if that space is empty.
 - **Report sheet** (optional): every candidate with its score and reason.
 
+Two columns are added to the result: **Match status** (Exact, No match, Second table only…) and **Match score**.
+
+![The result sheet in Excel](docs/images/result-sheet.png)
+
+This picture shows "Everything" in version 2.0, on made-up names. That version left three-part names (88%) unmerged. Since 2.1 they are merged after your review.
+
 ### 5. Refresh the result later
 
 When the data changes, open the result sheet and press **Refresh result**. The same steps run again with your decisions. Note that manual edits inside the result table are lost on refresh.
 
 ## Find duplicates
-
-![Find duplicates in one table](docs/images/en-4-duplicates.png)
 
 Choose **Find duplicates in one table** at the top of the window, then the table and the column to compare. After the review, choose the result:
 
@@ -170,8 +172,6 @@ Choose **Find duplicates in one table** at the top of the window, then the table
 The automatic acceptance score is higher here (90%), because a three-part name can link two different people. Try it on the «متبرعون» (donors) sheet in the demo file.
 
 ### Match Arabic names with English ones
-
-![Arabic names matched with English ones](docs/images/en-5-english-names.png)
 
 Import [`demo-import.csv`](demo-import.csv) as the second table against «الدرجات». Well-known names are accepted automatically. Ambiguous ones, such as Hamid (حامد or حميد), go to review.
 
