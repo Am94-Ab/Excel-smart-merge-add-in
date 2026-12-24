@@ -1,0 +1,5 @@
+# مخرجات البناء: تُنشر في Releases
+SmartMerge.dll
+installer/SmartMerge-Setup.exe
+installer/Guide.html
+*.exe
