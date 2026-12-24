@@ -153,10 +153,6 @@ If you press Next while suggestions are still undecided, the add-in asks whether
 
 Two columns are added to the result: **Match status** (Exact, No match, Second table only…) and **Match score**.
 
-![The result sheet in Excel](docs/images/result-sheet.png)
-
-This picture shows "Everything" in version 2.0, on made-up names. That version left three-part names (88%) unmerged. Since 2.1 they are merged after your review.
-
 ### 5. Refresh the result later
 
 When the data changes, open the result sheet and press **Refresh result**. The same steps run again with your decisions. Note that manual edits inside the result table are lost on refresh.
