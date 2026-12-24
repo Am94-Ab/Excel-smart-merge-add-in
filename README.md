@@ -5,7 +5,7 @@
 إضافة لبرنامج Excel على ويندوز. تدمج جدولين، أو تكشف التكرار في جدول واحد، حتى لو اختلفت كتابة الأسماء. بُنيت للأسماء العربية أولًا، وواجهتها بالعربية والإنجليزية.
 
 <!-- web -->
-**[تنزيل ملف التنصيب](https://github.com/Am94-Ab/Excel-smart-merge-add-in/releases/latest)** · **[English](README.en.md)**
+**[تنزيل ملف التنصيب](https://github.com/Am94-Ab/Excel-smart-merge-add-in/raw/main/download/SmartMerge-Setup.zip)** · **[English](README.en.md)**
 
 ![نافذة الدمج الذكي داخل Excel على ويندوز](docs/images/main-window.png)
 
@@ -64,7 +64,7 @@
 <!-- web -->
 ## التنصيب
 
-1. نزّل `SmartMerge-Setup.zip` من [صفحة الإصدارات](https://github.com/Am94-Ab/Excel-smart-merge-add-in/releases/latest)، ثم فك الضغط عنه.
+1. نزّل [`SmartMerge-Setup.zip`](https://github.com/Am94-Ab/Excel-smart-merge-add-in/raw/main/download/SmartMerge-Setup.zip) وفك الضغط عنه.
 2. احفظ عملك وأغلق Excel.
 3. شغّل `SmartMerge-Setup.exe` واتبع الخطوات. لا يحتاج إلى صلاحيات مدير.
 4. إذا ظهر تحذير SmartScreen فاختر **More info** ثم **Run anyway**. السبب أن الملف غير موقّع رقميًا.
@@ -235,7 +235,8 @@
 | `src/UI` | الواجهة |
 | `src/Excel` | ربط Excel والقراءة والكتابة |
 | `tests` | الاختبارات والقياس |
-| `installer` | ملف التنصيب (NSIS) |
+| `installer` | مصدر ملف التنصيب (NSIS) |
+| `download` | ملف التنصيب الجاهز |
 | `docs` | [التصميم](docs/design.md) و[البحث](docs/research.md) |
 
 | المهمة | الأمر |

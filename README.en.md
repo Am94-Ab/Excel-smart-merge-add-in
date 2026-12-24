@@ -2,7 +2,7 @@
 
 An Excel add-in for Windows. It joins two tables, or finds duplicates in one, even when names are written differently. It was built for Arabic names first, and the interface is in Arabic and English.
 
-**[Download the installer](https://github.com/Am94-Ab/Excel-smart-merge-add-in/releases/latest)** · **[العربية](README.md)**
+**[Download the installer](https://github.com/Am94-Ab/Excel-smart-merge-add-in/raw/main/download/SmartMerge-Setup.zip)** · **[العربية](README.md)**
 
 ![The Smart Merge window in Excel on Windows](docs/images/main-window.png)
 
@@ -56,7 +56,7 @@ It does not run in Excel for the web, on phones, or on Mac.
 
 ## Install
 
-1. Download `SmartMerge-Setup.zip` from the [releases page](https://github.com/Am94-Ab/Excel-smart-merge-add-in/releases/latest) and extract it.
+1. Download [`SmartMerge-Setup.zip`](https://github.com/Am94-Ab/Excel-smart-merge-add-in/raw/main/download/SmartMerge-Setup.zip) and extract it.
 2. Save your work and close Excel.
 3. Run `SmartMerge-Setup.exe` and follow the steps. No administrator rights are needed.
 4. If SmartScreen shows a warning, choose **More info**, then **Run anyway**. It appears because the file is not digitally signed.
@@ -223,7 +223,8 @@ Written in C# (a COM add-in with a WinForms interface) and compatible with C# 5,
 | `src/UI` | The interface |
 | `src/Excel` | The link to Excel, reading and writing |
 | `tests` | Tests and benchmarks |
-| `installer` | The installer (NSIS) |
+| `installer` | Source of the installer (NSIS) |
+| `download` | The ready installer |
 | `docs` | [Design](docs/design.md) and [research](docs/research.md) notes (Arabic) |
 
 | Task | Command |
