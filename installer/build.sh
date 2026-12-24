@@ -5,9 +5,8 @@ cd "$(dirname "$0")"
 python3 - <<'PY'
 import markdown, re
 md = open("../README.md", encoding="utf-8").read()
-md = re.sub(r"## التثبيت.*?(?=\n## )", "", md, flags=re.S)      # الدليل المثبَّت لا يحتاج إلى خطوات التثبيت
-md = re.sub(r"## التطوير.*", "", md, flags=re.S)
-md = re.sub(r"\[English\]\(#english\)|!\[[^\]]*\]\([^)]*\)", "", md)
+md = re.sub(r"<!-- web -->.*?<!-- /web -->", "", md, flags=re.S)   # أقسام لصفحة GitHub فقط: التنصيب والصور والتطوير
+md = re.sub(r"</?div[^>]*>|\[(?:`)?([^\]`]+)(?:`)?\]\((?!http)[^)]*\)", r"\1", md)   # الروابط النسبية لا تعمل في الدليل المثبَّت
 body = markdown.markdown(md, extensions=["tables", "sane_lists"])
 open("Guide.html", "w", encoding="utf-8").write("""<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>دليل الدمج الذكي</title>
 <style>body{font:16px/1.8 "Segoe UI",Tahoma,sans-serif;color:#1f2933;max-width:760px;margin:40px auto;padding:0 20px}h1{font-size:28px;color:#0b6e4f}h2{font-size:20px;margin-top:36px}
